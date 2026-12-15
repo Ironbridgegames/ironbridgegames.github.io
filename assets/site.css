@@ -169,3 +169,37 @@ footer .links{display:flex;gap:16px;flex-wrap:wrap}footer .links a{color:var(--d
 .ask label{display:block;font-size:14px;color:var(--dim);margin:0 0 12px}.ask input,.ask select,.ask textarea{display:block;width:100%;box-sizing:border-box;margin-top:5px;padding:10px 12px;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}.ask textarea{resize:vertical}
 .ask .btn{width:100%;justify-content:center;margin-top:4px}.ask .small{font-size:13px;color:var(--dim);margin:14px 0 0}
 @media(max-width:960px){.fwrap{grid-template-columns:minmax(0,1fr)}.ask{position:static}}
+/* guide: walkthroughs with pictures */
+.tochead{display:block;margin:14px 10px 4px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--rust2)}
+.prose h2.walk{display:flex;align-items:center;gap:12px;font-size:34px;margin-top:64px;padding-top:28px;border-top:1px solid var(--line)}.prose h2.walk i{font-size:38px;color:var(--rust2)}
+.prose .lead{font-size:18px;color:var(--ink)}
+.prose h3{display:flex;align-items:center;gap:12px;margin-top:40px;scroll-margin-top:84px}
+.step{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:var(--rust);font:600 17px Inter,system-ui,sans-serif;color:#fff}
+.num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--rust2);color:#fff;font:600 13px Inter,system-ui,sans-serif;vertical-align:1px;margin-right:2px}
+.fig{margin:16px 0}.fig img{margin:0;width:100%;cursor:zoom-in}.fig figcaption{font-size:14px;color:var(--dim);margin-top:8px}
+.pair{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:32px;align-items:start;margin:12px 0 8px}.pair>div>:first-child{margin-top:16px}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fig.narrow{max-width:420px}
+@media(max-width:900px){.pair,.ba{grid-template-columns:minmax(0,1fr)}}
+.zoom{position:fixed;inset:0;z-index:50;background:rgba(10,8,7,.92);display:grid;place-items:center;padding:24px;cursor:zoom-out}.zoom img{max-width:100%;max-height:100%;border-radius:10px}
+/* guide: full-width pages with a tab bar */
+.wrap.full{max-width:none}
+.phero.gh{padding:44px 0 30px}.phero.gh h1{font-size:clamp(36px,4.5vw,52px);margin-bottom:8px}
+.gtabs{position:sticky;top:64px;z-index:15;background:rgba(23,18,15,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.gtabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.gtabs a{display:flex;align-items:center;gap:9px;padding:15px 20px 13px;color:var(--dim);text-decoration:none;font:500 16px Inter,system-ui,sans-serif;border-bottom:3px solid transparent;white-space:nowrap;border-radius:6px 6px 0 0}
+.gtabs a i{font-size:20px;color:var(--rust2)}
+.gtabs a:hover{color:var(--ink);background:#2a201b}
+.gtabs a.on{color:var(--ink);border-bottom-color:var(--rust2);background:#241c18}
+.gdoc{grid-template-columns:250px minmax(0,1fr);padding:36px clamp(16px,3.2vw,64px) 80px}
+.gdoc .toc{top:132px}
+.gdoc .prose h2,.gdoc .prose h3{scroll-margin-top:136px}
+.gdoc .prose h2.walk:first-child{margin-top:0;padding-top:0;border-top:0}
+.gdoc .prose p,.gdoc .prose li{max-width:110ch}
+.gdoc .pair{grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:40px}
+.gdoc .fig.narrow{max-width:560px}
+.gdoc .ba{max-width:1400px}
+.gnext{display:flex;justify-content:space-between;gap:16px;margin:56px 0 0;padding-top:24px;border-top:1px solid var(--line)}
+@media(max-width:860px){.gdoc{grid-template-columns:minmax(0,1fr)}.gdoc .toc{position:static}.gtabs a{padding:12px 14px;font-size:15px}}
+.gtabs a .gi{width:22px;height:22px;object-fit:contain;opacity:.55;transition:opacity .15s}
+.gtabs a:hover .gi,.gtabs a.on .gi{opacity:1}

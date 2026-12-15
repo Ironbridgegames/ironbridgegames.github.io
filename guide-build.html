@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build your own tree | Foliage Lab guide</title>
+<meta name="description" content="How to build your own trees and adjust Megaplants with Foliage Lab for Unreal Engine 5.8, step by step with pictures.">
+<meta property="og:title" content="Foliage Lab guide | Ironbridge Games">
+<meta property="og:description" content="Build your own trees and adjust Megaplants with Foliage Lab, step by step with pictures.">
+<meta property="og:image" content="assets/guide/w_overview.jpg">
+<link rel="icon" href="assets/bridge.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/duotone/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="nav"></div>
+<section class="phero gh"><div class="wrap full"><div class="crumb"><a href="index.html">Home</a> / <a href="foliage-lab.html">Foliage Lab</a> / <a href="foliage-lab-guide.html">Guide</a> / Build your own tree</div><h1>Build your own tree</h1><p>Walkthrough 1: start a species of your own, shape it, save it, then make its younger versions.</p></div></section>
+<div class="gtabs"><div class="wrap full"><a href="foliage-lab-guide.html"><img class="gi" src="assets/icons/fl/app_logo_color.png" alt="">Start here</a><a href="guide-build.html" class="on"><img class="gi" src="assets/icons/fl/sapling.svg" alt="">Build your own tree</a><a href="guide-megaplant.html"><img class="gi" src="assets/icons/fl/megaplant_m.png" alt="">Adjust a Megaplant</a><a href="guide-reference.html"><img class="gi" src="assets/icons/fl/library.svg" alt="">Reference</a></div></div>
+<div class="wrap full doc gdoc"><aside class="toc"><a href="#b-new">1. Start a species</a><a href="#b-pick">2. Pick a part</a><a href="#b-trunk">3. Trunk and age</a><a href="#b-forces">4. Forces</a><a href="#b-skin">5. Bark bumps</a><a href="#b-branches">6. Branches</a><a href="#b-foliage">7. Foliage layers</a><a href="#b-save">8. Save it</a><a href="#b-ages">9. Younger versions</a></aside><div class="prose">
+<p class="lead">We'll make a <b>Douglas Fir</b> species from Epic's conifer starter, shape it, save the elder, then make younger versions of it. Swap in any species you like.</p>
+
+<h3 id="b-new"><span class="step">1</span>Start a species</h3>
+<div class="pair"><figure class="fig"><img src="assets/guide/w_newwin.jpg" alt="The New tree window"></figure><div>
+<ol class="steps2">
+<li>Press <b>New</b> in the toolbar.</li>
+<li>Type a <b>Species name</b>, for example <i>Douglas Fir</i> or <i>Cedar</i>. Foliage Lab guesses the <b>Tree type</b> from the name; change it if it's wrong.</li>
+<li>Pick what it <b>Starts from</b>: one of Epic's starter trees (Conifer, Deciduous tree, Shrub), a <b>shape</b> preset grown on the matching starter, or an <b>Empty graph</b> to build in the PVE editor.</li>
+<li>Press <b>Create tree</b>.</li>
+</ol>
+<p>Your tree opens straight away. It's the first version of your new species, saved in <code>FoliageLab/&lt;Type&gt;/&lt;Species&gt;/Data</code>. Everything you save from now on is another variation of it.</p></div></div>
+
+<h3 id="b-pick"><span class="step">2</span>Pick a part</h3>
+<figure class="fig"><img src="assets/guide/w_select.jpg" alt="Structure with Primary Branches picked, outlined in the viewport"></figure>
+<p><span class="num">1</span> <b>Tree (whole tree)</b> opens the controls for the whole tree. <span class="num">2</span> Click a part (Trunk, a branch level or a foliage layer), or click the tree itself. <span class="num">3</span> The viewport outlines what you picked (press <b>O</b> to turn the outline off). Its controls open in <b>Properties &gt; Selection</b>.</p>
+
+<h3 id="b-trunk"><span class="step">3</span>Trunk and age</h3>
+<div class="pair"><figure class="fig"><img src="assets/guide/w_trunk.jpg" alt="Trunk controls, Gen"></figure><div>
+<p>Click <b>Trunk</b>. The row of buttons under the search box works like SpeedTree's property groups: each shows one kind of setting, and <b>All</b> shows everything.</p>
+<ol class="steps2">
+<li>Click <b>Gen</b> (generation) to see what grows the tree.</li>
+<li><b>Growth cycles (age)</b> is the age slider: lower it for a younger tree, raise it for an older one. Above about 40 expect a short wait.</li>
+<li><b>Levels of branching</b>: 1 is a bare trunk, 2 adds primary branches, and so on.</li>
+</ol>
+<p><b>Adult height</b> is the height it's heading for when fully grown. Keep the real adult height and change the age to get younger trees. <b>Random seed</b> (or <b>Randomise seed</b>) gives a different tree with the same settings.</p></div></div>
+
+<h3 id="b-forces"><span class="step">4</span>Forces: light, weight and droop</h3>
+<div class="pair"><figure class="fig"><img src="assets/guide/w_forces.jpg" alt="Trunk Forces"></figure><div>
+<p>Click <span class="num">1</span> <b>Forces</b>. These <span class="num">2</span> are the pulls on the tree while it grows:</p>
+<ul>
+<li><b>Leader reaches for light</b> and <b>Branches reach for light</b>: how hard growth bends toward the sky.</li>
+<li><b>Wood weight</b> and <b>Needle / leaf weight</b>: heavier branches sag more.</li>
+<li><b>Gravity while growing</b> and <b>Droop after growth</b>: how much the whole tree hangs. <b>Droop lifts toward light</b> lets sunny branch ends curl back up.</li>
+</ul>
+<div class="callout"><i class="ph-duotone ph-lightbulb"></i><p>For a conifer with neat, evenly falling branches, try <b>Branches reach for light 0</b> and <b>Needle / leaf weight</b> around <b>0.2</b>.</p></div></div></div>
+
+<h3 id="b-skin"><span class="step">5</span>Bark bumps</h3>
+<div class="pair"><figure class="fig"><img src="assets/guide/w_disp.jpg" alt="Trunk Displacement"></figure><div>
+<p>Click <span class="num">1</span> <b>Displacement</b> for the bumps pushed into the bark from a texture. <span class="num">2</span> <b>Depth</b>, <b>Bias</b>, the pattern size around and along, and how many levels get bumps.</p>
+<p>Leave <span class="num">3</span> <b>Depth follows tree size and trunk thickness</b> ticked. When you shrink the tree or thin the trunk, the bumps shrink with it, so a thin trunk never gets spikes.</p>
+<p><b>Skin</b> holds the bark mesh detail, <b>Material</b> the material and UV settings, <b>Segments</b> the mesh density, <b>Animation</b> the bones for wind.</p></div></div>
+
+<h3 id="b-branches"><span class="step">6</span>Branches</h3>
+<div class="pair"><figure class="fig"><img src="assets/guide/w_primary.jpg" alt="Primary branches controls"></figure><div>
+<p>Click <b>Primary Branches</b>. The green pill shows what they grow on. <b>Primary: grow</b> is how they grow, so changing it regrows the tree:</p>
+<ol class="steps2">
+<li><b>Pattern type</b>: Alternate, Opposite, Decussate, Whorled (rings, like a fir) or Spiral.</li>
+<li><b>Buds per ring</b>: how many branches come out at each ring, between a min and a max. <b>Angle off parent</b> and <b>Roll per node</b> set how they point and turn.</li>
+<li><b>Sprout chance along the trunk</b>: draw where branches are likely, base on the left, top on the right. The buttons under it (Flat, Taper, Cone, Inverted, Bell, Ellipse, Flame) are ready-made shapes.</li>
+<li><b>Primary: edit after growth</b> changes this level only, on the grown tree, without regrowing: <b>Start</b> and <b>End</b> up the trunk, even spacing, length, angle, smoothing and density.</li>
+</ol></div></div>
+<div class="pair"><figure class="fig"><img src="assets/guide/w_secondary.jpg" alt="Secondary branches controls"></figure><div>
+<p><b>Secondary Branches</b> and <b>Twigs</b> work the same way, measured along their parent branch (left = where it joins, right = its tip).</p>
+<p><b>Start along the branch</b> and <b>End along the branch</b> say where they're kept. <b>Tilt along the branch</b> and <b>Length along the branch</b> are curves, so twigs near the tip can be shorter and lift more. <b>+ Thickness falloff curve</b> and <b>+ Natural bends</b> add those controls when you want them.</p>
+<p>Want more? <b>More controls</b> shows extra rows, and <b>Advanced (every PVE setting)</b> shows the raw PVE settings for this part.</p></div></div>
+
+<h3 id="b-foliage"><span class="step">7</span>Foliage layers</h3>
+<div class="pair"><figure class="fig"><img src="assets/guide/w_layer.jpg" alt="A foliage layer's controls"></figure><div>
+<p>Each foliage layer places one set of needles, leaves or twig assemblies. Click a layer under <b>Foliage</b> in Structure. Give it a <b>Name</b> (for example <i>Dead twigs</i>) so it's easy to find.</p>
+<ol class="steps2">
+<li><b>Duplicate layer</b> adds a copy with its own meshes, <b>+ Outer canopy copy</b> adds one that only grows on the lit outside of the crown, and <b>Remove layer</b> takes it away.</li>
+<li><b>Assemblies</b>: the meshes in this layer. Swap one with the picker, <b>+ Add assembly</b>, or <b>Remove</b>. The numbers say where each one prefers to go: Light 0 = shade, Health 0 = dying twigs, Height 0 = base, Generation 0 = trunk. <b>Only on branch tips</b> keeps it to the tips.</li>
+<li><b>Size and age</b>: <b>Size</b> of each copy. With <b>Follows tree age</b> ticked, a younger tree uses <b>Size when young</b> and <b>Amount when young</b>, blending to the full values at the tree's own age. The line underneath shows what it's doing right now.</li>
+</ol>
+<p>Further down, <b>Where it grows</b> picks the placement (spread between heights, or in from the branch tips) and which levels it grows on: lit buttons are on. That's how you keep dead twigs off the trunk. <b>Leaf direction</b> sets Tilt, Roll and Turn, each with a Random range.</p></div></div>
+
+<h3 id="b-save"><span class="step">8</span>Save it</h3>
+<div class="pair"><figure class="fig"><img src="assets/guide/w_library.jpg" alt="The Library panel"></figure><div>
+<p>The <b>Library</b> shows your species <span class="num">1</span>. The age buttons <span class="num">2</span> filter the list; <b>All</b> shows every version, grouped by stage. Your versions <span class="num">3</span> are tiles with their height and the Foliage Lab logo.</p>
+<ol class="steps2">
+<li>Press <span class="num">4</span> <b>Save</b> (Ctrl+S) to write over your own version, or <b>Save as new</b> to keep it and add another.</li>
+<li>The stage button <span class="num">5</span> shows where it goes, for example <b>Auto: Elder</b>. Auto picks the stage from the height; click it to choose one yourself.</li>
+</ol>
+<p>Double-click a version (or press F2) to rename it, right-click to move it to another stage. To start a new species from this one instead, type a name in <b>Save as species</b> first.</p></div></div>
+
+<h3 id="b-ages"><span class="step">9</span>Make younger versions</h3>
+<p>Now build the family: mature, juvenile, sapling, seedling. Click <b>Trunk</b>, lower <b>Growth cycles (age)</b>, check it, then <b>Save as new</b>. Repeat.</p>
+<div class="ba"><figure class="fig"><img src="assets/guide/y_elder.jpg" alt="The elder at age 60, 22.8 m"><figcaption>Age 60: the elder, 22.8 m.</figcaption></figure><figure class="fig"><img src="assets/guide/y_young.jpg" alt="The same tree at age 40, 17.1 m"><figcaption>Age 40: same species, a younger tree, 17.1 m.</figcaption></figure></div>
+<div class="pair"><figure class="fig"><img src="assets/guide/y_card.jpg" alt="Foliage following the age"></figure><div>
+<p>As the tree gets younger, each foliage layer follows it <span class="num">1</span>: copies get smaller, and dead branches thin out, because young trees haven't shaded out their lower branches yet. Here, at age 40 of 60, the dead layer is at 78% size and 73% amount.</p>
+<p>Adjust <b>Size when young</b> and <b>Amount when young</b> per layer until each age looks right. Untick <b>Follows tree age</b> to keep a layer at full size.</p>
+<table><tr><th>Stage</th><th>Auto picks it when the tree is</th></tr>
+<tr><td>Seedling</td><td>under 1 m</td></tr><tr><td>Sapling</td><td>1 to 3 m</td></tr><tr><td>Juvenile</td><td>3 to 8 m</td></tr><tr><td>Mature</td><td>8 to 20 m</td></tr><tr><td>Elder</td><td>20 m and over</td></tr></table></div></div>
+<div class="gnext"><a class="btn" href="foliage-lab-guide.html"><i class="ph ph-arrow-left"></i>Start here</a><a class="btn solid" href="guide-megaplant.html">Adjust a Megaplant<i class="ph ph-arrow-right"></i></a></div>
+</div></div>
+<div id="foot"></div>
+<script src="assets/site.js"></script>
+</body>
+</html>

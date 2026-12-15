@@ -37,5 +37,10 @@ let last=null;document.addEventListener('pointerover',e=>{const t=e.target.close
 document.addEventListener('click',e=>{if(e.target.closest('a,button'))tick(1200,.045,.05)},true);
 // doc pages: highlight the section in view
 const toc=[...document.querySelectorAll('.toc a')];
-if(toc.length){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){toc.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}}),{rootMargin:'-30% 0px -60% 0px'});document.querySelectorAll('.prose h2[id]').forEach(h=>io.observe(h))}
+if(toc.length){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){toc.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}}),{rootMargin:'-30% 0px -60% 0px'});document.querySelectorAll('.prose h2[id],.prose h3[id]').forEach(h=>io.observe(h))}
 }
+
+// guide pictures: click to see them full size
+document.addEventListener('click',e=>{const z=document.querySelector('.zoom');if(z){z.remove();return}
+const im=e.target.closest('.fig img');if(!im)return;const d=document.createElement('div');d.className='zoom';d.innerHTML='<img alt="">';d.firstChild.src=im.src;d.firstChild.alt=im.alt;document.body.appendChild(d)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('.zoom')?.remove()});
