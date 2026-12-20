@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reference | Foliage Lab guide</title>
-<meta name="description" content="How to build your own trees and adjust Megaplants with Foliage Lab for Unreal Engine 5.8, step by step with pictures.">
-<meta property="og:title" content="Foliage Lab guide | Ironbridge Games">
-<meta property="og:description" content="Build your own trees and adjust Megaplants with Foliage Lab, step by step with pictures.">
+<title>Reference | Nature Lab guide</title>
+<meta name="description" content="How to build your own trees and adjust Megaplants with Nature Lab for Unreal Engine 5.8, step by step with pictures.">
+<meta property="og:title" content="Nature Lab guide | Ironbridge Games">
+<meta property="og:description" content="Build your own trees and adjust Megaplants with Nature Lab, step by step with pictures.">
 <meta property="og:image" content="assets/guide/w_overview.jpg">
 <link rel="icon" href="assets/bridge.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,8 +18,8 @@
 </head>
 <body>
 <div id="nav"></div>
-<section class="phero gh"><div class="wrap full"><div class="crumb"><a href="index.html">Home</a> / <a href="foliage-lab.html">Foliage Lab</a> / <a href="foliage-lab-guide.html">Guide</a> / Reference</div><h1>Reference</h1><p>Every panel, export and wind, shortcuts, troubleshooting and support.</p></div></section>
-<div class="gtabs"><div class="wrap full"><a href="foliage-lab-guide.html"><img class="gi" src="assets/icons/fl/app_logo_color.png" alt="">Start here</a><a href="guide-build.html"><img class="gi" src="assets/icons/fl/sapling.svg" alt="">Build your own tree</a><a href="guide-megaplant.html"><img class="gi" src="assets/icons/fl/megaplant_m.png" alt="">Adjust a Megaplant</a><a href="guide-reference.html" class="on"><img class="gi" src="assets/icons/fl/library.svg" alt="">Reference</a></div></div>
+<section class="phero gh"><div class="wrap full"><div class="crumb"><a href="index.html">Home</a> / <a href="nature-lab.html">Nature Lab</a> / <a href="nature-lab-guide.html">Guide</a> / Reference</div><h1>Reference</h1><p>Every panel, export and wind, shortcuts, troubleshooting and support.</p></div></section>
+<div class="gtabs"><div class="wrap full"><a href="nature-lab-guide.html"><img class="gi" src="assets/icons/fl/app_logo_color.png" alt="">Start here</a><a href="guide-build.html"><img class="gi" src="assets/icons/fl/sapling.svg" alt="">Build your own tree</a><a href="guide-megaplant.html"><img class="gi" src="assets/icons/fl/megaplant_m.png" alt="">Adjust a Megaplant</a><a href="guide-reference.html" class="on"><img class="gi" src="assets/icons/fl/library.svg" alt="">Reference</a></div></div>
 <div class="wrap full doc gdoc"><aside class="toc"><a href="#structure">Structure</a><a href="#properties">Properties</a><a href="#library">Library and stages</a><a href="#scene">Scene and preview</a><a href="#export">Export and real wind</a><a href="#shortcuts">Shortcuts</a><a href="#trouble">Troubleshooting</a><a href="#support">Support</a></aside><div class="prose">
 <h2 id="structure">Reference: Structure</h2>
 <p><b>Tree (whole tree)</b>, then Trunk, Primary Branches, Secondary Branches, Twigs, Foliage and each foliage layer. Click a part to edit it, or click the tree itself in the viewport; the outline shows what's selected. The eye shows or hides a part. <b>Esc</b> or a click on empty space clears the selection.</p>
@@ -54,35 +54,35 @@
 <p>A green value with a round arrow next to it has been changed; click the arrow to put it back. <b>Reset this part</b> puts the whole part back.</p>
 
 <h2 id="library">Reference: Library and stages</h2>
-<p>Choose a <b>Type</b> and a <b>Species</b>, then click a version. Types: Coniferous, Broadleaf, Palms, Shrubs and Bushes, Grasses, Ferns, Herbaceous, Flowering, Climbers and Vines, Bamboo and Reeds, Cacti and Succulents, Aquatic, Mosses, Other. Foliage Lab guesses the type from the name; the <b>Set type</b> button fixes a wrong guess.</p>
+<p>Choose a <b>Type</b> and a <b>Species</b>, then click a version. Types: Coniferous, Broadleaf, Palms, Shrubs and Bushes, Grasses, Ferns, Herbaceous, Flowering, Climbers and Vines, Bamboo and Reeds, Cacti and Succulents, Aquatic, Mosses, Other. Nature Lab guesses the type from the name; the <b>Set type</b> button fixes a wrong guess.</p>
 <p><b>Delete</b> moves your version to a <code>_Junk</code> folder, so nothing is lost. Library originals can't be deleted.</p>
 
 <h2 id="scene">Reference: Scene and preview</h2>
 <div class="pair"><figure class="fig"><img src="assets/guide/w_scene.jpg" alt="Scene panel"></figure><div>
 <p>Viewport buttons, top right: <b>outline</b> the selected part, <b>height</b> indicator, <b>bones</b> (trunk gold, primaries green, secondaries blue, twigs violet), <b>wind</b>, <b>frame</b> and <b>screenshot</b>.</p>
-<p><b>Scene &gt; Viewport</b>: wind preview strength and speed, floor and grid colours, background or sky, fog, and the height indicator's look. <b>Scene &gt; Lighting</b>: sun, sky and environment, kept in Foliage Lab's own profile. <b>Scene &gt; Figure</b>: the person for scale, at a fixed spot, with any skeletal mesh and animation.</p></div></div>
+<p><b>Scene &gt; Viewport</b>: wind preview strength and speed, floor and grid colours, background or sky, fog, and the height indicator's look. <b>Scene &gt; Lighting</b>: sun, sky and environment, kept in Nature Lab's own profile. <b>Scene &gt; Figure</b>: the person for scale, at a fixed spot, with any skeletal mesh and animation.</p></div></div>
 
 <h2 id="export">Reference: Export and real wind</h2>
 <div class="pair"><figure class="fig"><img src="assets/guide/w_export.jpg" alt="Export panel"></figure><div>
 <p>Set the folder, mesh name and mesh type (static or skeletal) in <b>Export</b>, press <b>Export</b>, then confirm in Unreal's export window. Export uses the <b>saved</b> tree.</p>
 <p>The yellow warnings come from Unreal: turn on Nanite Foliage (and voxels) in Project Settings if you want Nanite assemblies.</p>
-<p><b>Wind in level</b> exports the skeletal version and stands it in your level in front of the camera, so you can see it at full quality. For Unreal's Dynamic Wind to move a tree in your game, place the exported skeletal mesh with an <b>Instanced Skinned Mesh</b> component whose <b>Transform Provider</b> is a <b>Dynamic Wind Data</b> asset, with the project settings from <a href="foliage-lab-guide.html#enable">Project settings for wind</a>. Delete <code>FoliageLab_WindPreview</code> when you're done.</p></div></div>
+<p><b>Wind in level</b> exports the skeletal version and stands it in your level in front of the camera, so you can see it at full quality. For Unreal's Dynamic Wind to move a tree in your game, place the exported skeletal mesh with an <b>Instanced Skinned Mesh</b> component whose <b>Transform Provider</b> is a <b>Dynamic Wind Data</b> asset, with the project settings from <a href="nature-lab-guide.html#enable">Project settings for wind</a>. Delete <code>NatureLab_WindPreview</code> when you're done.</p></div></div>
 
 <h2 id="shortcuts">Shortcuts</h2>
 <table><tr><th>Do this</th><th>To</th></tr>
 <tr><td>F</td><td>Frame the tree</td></tr><tr><td>O</td><td>Outline on or off</td></tr><tr><td>Ctrl+S</td><td>Save</td></tr><tr><td>F2</td><td>Rename the open version</td></tr><tr><td>Click the tree</td><td>Select that part</td></tr><tr><td>Esc, or click empty space</td><td>Clear the selection</td></tr><tr><td>Ctrl+Z</td><td>Undo</td></tr><tr><td>Double-click a version</td><td>Rename it</td></tr><tr><td>Right-click a version</td><td>Move it to another stage</td></tr><tr><td>Auto Regenerate off (bottom right)</td><td>Make several edits, then press Generate</td></tr></table>
 
 <h2 id="trouble">Troubleshooting</h2>
-<h3>My trees don't show up</h3><p>Open <b>Layout &gt; Setup</b>, check the folders and press <b>Rescan</b>. Foliage Lab lists Procedural Vegetation graphs, so a tree needs one (Megaplants come with one).</p>
-<h3>A species is under the wrong type</h3><p>Click the <b>Set type</b> button next to Species and pick the right one. Foliage Lab remembers it.</p>
-<h3>Versions say "Not measured"</h3><p>Click them once. Foliage Lab measures a tree when it first opens it, then files it under its stage.</p>
+<h3>My trees don't show up</h3><p>Open <b>Layout &gt; Setup</b>, check the folders and press <b>Rescan</b>. Nature Lab lists Procedural Vegetation graphs, so a tree needs one (Megaplants come with one).</p>
+<h3>A species is under the wrong type</h3><p>Click the <b>Set type</b> button next to Species and pick the right one. Nature Lab remembers it.</p>
+<h3>Versions say "Not measured"</h3><p>Click them once. Nature Lab measures a tree when it first opens it, then files it under its stage.</p>
 <h3>"Build failed" in the status bar</h3><p>PVE couldn't build that tree with the current settings. The viewport keeps the last good tree. Press <b>Undo</b> or <b>Reset</b>; details are in the Output Log under LogPCG.</p>
 <h3>My export doesn't include my edits</h3><p>Export uses the saved tree. Press <b>Save</b>, then export the new version.</p>
 <h3>I closed a panel</h3><p><b>Layout</b> reopens any panel; <b>Layout &gt; Reset layout</b> puts everything back.</p>
 
 <h2 id="support">Support</h2>
 <p>Answers to common questions are on the <a href="support.html">Support page</a>, searchable.</p>
-<p>In Foliage Lab, open <b>Help &gt; Report issue</b>. It copies a short report (versions and the tree you had open) and opens an email to us. Add what happened and send.</p>
+<p>In Nature Lab, open <b>Help &gt; Report issue</b>. It copies a short report (versions and the tree you had open) and opens an email to us. Add what happened and send.</p>
 <p><a class="btn solid" href="mailto:ironbridge.support@gmail.com"><i class="ph-duotone ph-envelope-simple"></i>ironbridge.support@gmail.com</a> <a class="btn" href="https://discord.gg/D6E86yjExd"><i class="ph-duotone ph-discord-logo"></i>Join us on Discord</a></p>
 <p>On Discord, ask in <b>#support</b>, share your trees in <b>#showcase</b> and swap Look presets in <b>#themes</b>.</p>
 <div class="gnext"><a class="btn" href="guide-megaplant.html"><i class="ph ph-arrow-left"></i>Adjust a Megaplant</a></div>

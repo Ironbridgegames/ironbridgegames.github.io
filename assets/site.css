@@ -133,7 +133,7 @@ footer img{height:64px;width:auto}
 .steps2 li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--rust);display:grid;place-items:center;font-weight:600;font-size:14px}
 @media(max-width:860px){.doc{grid-template-columns:minmax(0,1fr)}.toc{position:static;flex-direction:row;flex-wrap:wrap}}
 footer .links{display:flex;gap:16px;flex-wrap:wrap}footer .links a{color:var(--dim);text-decoration:none}footer .links a:hover{color:var(--ink)}
-/* engraved Foliage Lab icons, tinted with a rust gradient */
+/* engraved Nature Lab icons, tinted with a rust gradient */
 .eng{display:block;width:56px;height:56px;background:linear-gradient(165deg,#f0a184 0%,#c8664d 45%,#8a3424 100%);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;transition:transform .25s}
 .feat2:hover .eng{transform:translateY(-2px) scale(1.06)}
 .stages{display:flex;align-items:flex-end;gap:6px}.stages .eng{width:auto;flex:1;max-width:48px}
@@ -146,7 +146,7 @@ footer .links{display:flex;gap:16px;flex-wrap:wrap}footer .links a{color:var(--d
 .card.air:hover{background:linear-gradient(155deg,#233a50 0%,#172637 48%,#0f1822 100%);box-shadow:0 14px 34px rgba(0,0,0,.35)}
 /* full width: wider grids on big screens */
 @media(min-width:1500px){.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.shots{grid-template-columns:repeat(3,minmax(0,1fr))}.doc{grid-template-columns:280px minmax(0,1fr)}.prose p,.prose li{max-width:90ch}}
-/* second-level menu: Tools > Foliage Lab > Overview / Guide */
+/* second-level menu: Tools > Nature Lab > Overview / Guide */
 .sub{position:relative}
 .ddm a.has{position:relative;padding-right:34px}
 .sc{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:14px;color:var(--dim);transition:transform .18s}

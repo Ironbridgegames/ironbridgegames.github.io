@@ -1,86 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Foliage Lab guide | Ironbridge Games</title>
-<meta name="description" content="How to build your own trees and adjust Megaplants with Foliage Lab for Unreal Engine 5.8, step by step with pictures.">
-<meta property="og:title" content="Foliage Lab guide | Ironbridge Games">
-<meta property="og:description" content="Build your own trees and adjust Megaplants with Foliage Lab, step by step with pictures.">
-<meta property="og:image" content="assets/guide/w_overview.jpg">
-<link rel="icon" href="assets/bridge.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/duotone/style.css">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
-</head>
-<body>
-<div id="nav"></div>
-<section class="phero gh"><div class="wrap full"><div class="crumb"><a href="index.html">Home</a> / <a href="foliage-lab.html">Foliage Lab</a> / <a href="foliage-lab-guide.html">Guide</a></div><h1>Foliage Lab guide</h1><p>Install, setup, a tour of the window and what's new. Then pick a walkthrough from the tabs above.</p></div></section>
-<div class="gtabs"><div class="wrap full"><a href="foliage-lab-guide.html" class="on"><img class="gi" src="assets/icons/fl/app_logo_color.png" alt="">Start here</a><a href="guide-build.html"><img class="gi" src="assets/icons/fl/sapling.svg" alt="">Build your own tree</a><a href="guide-megaplant.html"><img class="gi" src="assets/icons/fl/megaplant_m.png" alt="">Adjust a Megaplant</a><a href="guide-reference.html"><img class="gi" src="assets/icons/fl/library.svg" alt="">Reference</a></div></div>
-<div class="wrap full doc gdoc"><aside class="toc"><a href="#install">Install</a><a href="#setup">First run: Setup</a><a href="#tour">A tour of the window</a><a href="#new">New in this version</a><a href="#enable">Project settings for wind</a></aside><div class="prose">
-<h2 id="install">Install</h2>
-<ol class="steps2">
-<li>Get Foliage Lab on Fab, then open the <b>Epic Games Launcher</b> and find it in your <b>Fab Library</b>.</li>
-<li>Click <b>Install to Engine</b> and choose <b>Unreal Engine 5.8</b>.</li>
-<li>Open your project, go to <b>Edit &gt; Plugins</b>, search for <b>Foliage Lab</b> and tick it. Procedural Vegetation Editor and PCG switch on with it.</li>
-<li>Restart the editor when asked.</li>
-<li>Open it from <b>Tools &gt; Foliage Lab</b>. You can also press <b>Send to Foliage Lab</b> in the Procedural Vegetation Editor toolbar, or right-click a PVE asset in the Content Browser and choose <b>Open in Foliage Lab</b>.</li>
-</ol>
-
-<h2 id="setup">First run: Setup</h2>
-<p>The first time it opens, Foliage Lab shows <b>Setup</b>. Check the folders, then press <b>Done</b>. Reopen it any time from <b>Layout &gt; Setup</b>.</p>
-<table><tr><th>Setting</th><th>What it does</th></tr>
-<tr><td>Look for trees in</td><td>Content folders to search, separated by <code>;</code>. Default: your whole project (<code>/Game</code>).</td></tr>
-<tr><td>Read-only libraries</td><td>Trees here are never changed. Megaplants usually land in <code>/Game/Megaplant_Library</code>.</td></tr>
-<tr><td>Hide these folders</td><td>Anything you don't want in the Library.</td></tr>
-<tr><td>Save new versions to</td><td>Where your trees go, as <code>Type / Species / Data</code>. Default <code>/Game/FoliageLab</code>.</td></tr></table>
-
-<h2 id="tour">A tour of the window</h2>
-<figure class="fig"><img src="assets/guide/w_overview.jpg" alt="The Foliage Lab window with a Douglas Fir open"><figcaption>Foliage Lab with a Douglas Fir open: Structure and Properties on the left, the live tree in the middle, Library and Tree info on the right.</figcaption></figure>
-<table><tr><th></th><th>Area</th><th>What it's for</th></tr>
-<tr><td><span class="num">1</span></td><td>Structure</td><td>The parts of the tree. Click one to edit it; the eye shows or hides it. Nodes and Graph sit in tabs next to it.</td></tr>
-<tr><td><span class="num">2</span></td><td>Properties</td><td>The controls. <b>Selection</b> (the part you clicked), <b>General</b> (the whole tree), <b>Reshape</b> (each branch level), Foliage, Materials and Variants.</td></tr>
-<tr><td><span class="num">3</span></td><td>Viewport</td><td>The live tree, with a 1.8 m person and a height line for scale.</td></tr>
-<tr><td><span class="num">4</span></td><td>Library</td><td>Every tree in your project by Type, Species and age, as square tiles grouped by stage. Export and Help sit in tabs next to it.</td></tr>
-<tr><td><span class="num">5</span></td><td>Tree info, Look, Scene</td><td>What the open tree is and what you've changed, Foliage Lab's own colours, and the preview's lighting and figure.</td></tr></table>
-<figure class="fig"><img src="assets/guide/w_toolbar.jpg" alt="The toolbar"></figure>
-<p><span class="num">1</span> <b>New</b> starts a species of your own. <b>Clear</b> empties the stage (no tree open, nothing selected; it asks first if you have unsaved edits). <span class="num">2</span> <b>Generate</b> regrows the tree (it happens by itself while Auto Regenerate is on). <span class="num">3</span> <b>Save</b> (Ctrl+S) writes your edits into your own Lab version, or makes a new Lab version when you started from an original. <b>Save as new</b> (in the Library) always makes another version. <span class="num">4</span> <b>Reset</b> undoes every unsaved edit. <span class="num">5</span> <b>Export</b> makes game-ready meshes. <b>Frame</b> fits the tree in view (F), <b>Graph</b> opens it in Unreal's Procedural Vegetation Editor, <b>Layout</b> reopens closed panels.</p>
-<div class="callout"><i class="ph-duotone ph-shield-check"></i><p>Your originals are safe. Everything you change is a preview until you press <b>Save</b>. Megaplants and starter trees are never written over: saving them makes a <b>Lab version</b>. Saving over a Lab version keeps the old copy in <code>_Backup</code>. Leaving a tree with unsaved edits always asks first.</p></div>
-
-<h2 id="new">New in this version</h2>
-<div class="pair"><figure class="fig"><img src="assets/guide/v_structure.jpg" alt="Structure with the Tree (whole tree) row"></figure><div>
-<p><b>Tree (whole tree)</b> sits at the top of Structure. Click it for the whole-tree controls on <b>General</b>. Click a foliage layer and the viewport outlines the branch levels it grows on.</p></div></div>
-
-<h3>General: thickness by level</h3>
-<div class="pair"><figure class="fig"><img src="assets/guide/w_general.jpg" alt="General tab with Thickness by level"></figure><div>
-<p><b>Thickness by level</b> sets how thick the trunk and each branch level are, straight from PVE's Mesh Builder. Two more controls sit under it:</p>
-<ul><li><b>Thinning toward the tips (Da Vinci)</b>: each branch is thinner than the one it grows from. Lower it for fuller branches.</li><li><b>Thinnest twig (mm radius)</b>: no branch tip gets thinner than this. Raise it if the tips look like hair.</li></ul>
-<p>Some Megaplant variants ship with thin levels (0.6 or less). If branches look spindly, raise them toward 1.0 here.</p></div></div>
-<div class="ba"><figure class="fig"><img src="assets/guide/t_before.jpg" alt="English Oak crown before"><figcaption>Before: the English Oak as it comes.</figcaption></figure><figure class="fig"><img src="assets/guide/t_after.jpg" alt="English Oak crown after"><figcaption>After: Da Vinci 0.22 to 0.1, thinnest twig 4 to 20 mm. Fuller branches, same tree.</figcaption></figure></div>
-
-<h3>Every slider shows what you changed</h3>
-<div class="pair"><figure class="fig"><img src="assets/guide/v_reshape.jpg" alt="Reshape controls with a changed Angle shown in green"></figure><div>
-<p>A changed slider turns <b>green</b> with a reset arrow. The arrow puts it back to the value the tree came in with. The level buttons (Trunk, Primary, Secondary, Twigs) follow your Look colours.</p>
-<p><b>Angle</b> lifts or droops every branch of a level the same way, measured from the branch it grows on, and never swings a branch back over the trunk.</p>
-<p>Multi-stem trees: on <b>Trunk</b>, <b>Even length</b> pulls every stem to the same length and <b>Density</b> keeps a share of the extra stems (the main stem always stays).</p></div></div>
-
-<h3>Foliage layers</h3>
-<div class="pair"><figure class="fig"><img src="assets/guide/v_layer.jpg" alt="A foliage layer card with Duplicate, Outer canopy and Remove buttons"></figure><div>
-<ul><li><b>Duplicate layer</b>: a copy with its own meshes, so changing it never changes the original.</li><li><b>+ Outer canopy copy</b>: a copy that only grows where the crown is lit, for a fuller outer shell.</li><li><b>Remove layer</b>.</li><li>Swap any assembly for your own mesh with the picker.</li><li><b>Leaf direction</b> now has fixed <b>Tilt</b>, <b>Roll</b> and <b>Turn</b> with a <b>Random</b> range on each, and <b>also on branch tips</b> for each aim and face rule (small trees are mostly tips).</li></ul></div></div>
-
-<h3>Library and Tree info</h3>
-<div class="pair"><figure class="fig"><img src="assets/guide/m_library.jpg" alt="The Library with stage groups and tiles"></figure><figure class="fig"><img src="assets/guide/v_treeinfo.jpg" alt="Tree info with pills and dimensions"></figure></div>
-<p>Trees are tiles grouped by stage (Seedling, Sapling, Juvenile, Mature, Elder, set by height). The badge shows where a tree came from: <b>M</b> for a Megaplant original, the Foliage Lab logo for your own Lab version. <b>Tree info</b> shows the open tree: stage, Recorded or Grown, Megaplant or Lab, its size, its geometry, what you can edit on it, and a list of the changes you haven't saved yet.</p>
-
-<h2 id="enable">Project settings for wind</h2>
-<ol class="steps2"><li><b>Edit &gt; Plugins</b>: Procedural Vegetation Editor on (it turns on Dynamic Wind).</li><li><b>Project Settings &gt; Engine &gt; Rendering</b>: <b>Nanite Foliage (Experimental)</b> on. Without it, Megaplants warn that Nanite assemblies are disabled and wind skips them.</li><li><b>Project Settings &gt; Platforms &gt; Windows</b>: DirectX 12 with <b>SM6</b>.</li><li>Restart the editor.</li><li>Optional: add the <b>Third Person</b> content pack so the 1.8 m figure plays an idle.</li></ol>
-<div class="callout"><i class="ph-duotone ph-info"></i><p>The wind in Foliage Lab's viewer is a preview sway. Unreal's real Dynamic Wind runs on the exported skeletal mesh in a level.</p></div>
-<div class="gnext"><span></span><a class="btn solid" href="guide-build.html">Build your own tree<i class="ph ph-arrow-right"></i></a></div>
-</div></div>
-<div id="foot"></div>
-<script src="assets/site.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Moved | Ironbridge Games</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://ironbridgegames.github.io/nature-lab-guide.html">
+<meta http-equiv="refresh" content="0; url=nature-lab-guide.html">
+<script>location.replace("nature-lab-guide.html"+location.hash)</script>
+</head><body style="background:#121212;color:#ddd;font-family:sans-serif;padding:40px">
+<p>This page has moved to <a href="nature-lab-guide.html" style="color:#9be26b">nature-lab-guide.html</a>.</p>
+</body></html>

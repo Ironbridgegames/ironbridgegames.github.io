@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Build your own tree | Foliage Lab guide</title>
-<meta name="description" content="How to build your own trees and adjust Megaplants with Foliage Lab for Unreal Engine 5.8, step by step with pictures.">
-<meta property="og:title" content="Foliage Lab guide | Ironbridge Games">
-<meta property="og:description" content="Build your own trees and adjust Megaplants with Foliage Lab, step by step with pictures.">
+<title>Build your own tree | Nature Lab guide</title>
+<meta name="description" content="How to build your own trees and adjust Megaplants with Nature Lab for Unreal Engine 5.8, step by step with pictures.">
+<meta property="og:title" content="Nature Lab guide | Ironbridge Games">
+<meta property="og:description" content="Build your own trees and adjust Megaplants with Nature Lab, step by step with pictures.">
 <meta property="og:image" content="assets/guide/w_overview.jpg">
 <link rel="icon" href="assets/bridge.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,8 +18,8 @@
 </head>
 <body>
 <div id="nav"></div>
-<section class="phero gh"><div class="wrap full"><div class="crumb"><a href="index.html">Home</a> / <a href="foliage-lab.html">Foliage Lab</a> / <a href="foliage-lab-guide.html">Guide</a> / Build your own tree</div><h1>Build your own tree</h1><p>Walkthrough 1: start a species of your own, shape it, save it, then make its younger versions.</p></div></section>
-<div class="gtabs"><div class="wrap full"><a href="foliage-lab-guide.html"><img class="gi" src="assets/icons/fl/app_logo_color.png" alt="">Start here</a><a href="guide-build.html" class="on"><img class="gi" src="assets/icons/fl/sapling.svg" alt="">Build your own tree</a><a href="guide-megaplant.html"><img class="gi" src="assets/icons/fl/megaplant_m.png" alt="">Adjust a Megaplant</a><a href="guide-reference.html"><img class="gi" src="assets/icons/fl/library.svg" alt="">Reference</a></div></div>
+<section class="phero gh"><div class="wrap full"><div class="crumb"><a href="index.html">Home</a> / <a href="nature-lab.html">Nature Lab</a> / <a href="nature-lab-guide.html">Guide</a> / Build your own tree</div><h1>Build your own tree</h1><p>Walkthrough 1: start a species of your own, shape it, save it, then make its younger versions.</p></div></section>
+<div class="gtabs"><div class="wrap full"><a href="nature-lab-guide.html"><img class="gi" src="assets/icons/fl/app_logo_color.png" alt="">Start here</a><a href="guide-build.html" class="on"><img class="gi" src="assets/icons/fl/sapling.svg" alt="">Build your own tree</a><a href="guide-megaplant.html"><img class="gi" src="assets/icons/fl/megaplant_m.png" alt="">Adjust a Megaplant</a><a href="guide-reference.html"><img class="gi" src="assets/icons/fl/library.svg" alt="">Reference</a></div></div>
 <div class="wrap full doc gdoc"><aside class="toc"><a href="#b-new">1. Start a species</a><a href="#b-pick">2. Pick a part</a><a href="#b-trunk">3. Trunk and age</a><a href="#b-forces">4. Forces</a><a href="#b-skin">5. Bark bumps</a><a href="#b-branches">6. Branches</a><a href="#b-foliage">7. Foliage layers</a><a href="#b-save">8. Save it</a><a href="#b-ages">9. Younger versions</a></aside><div class="prose">
 <p class="lead">We'll make a <b>Douglas Fir</b> species from Epic's conifer starter, shape it, save the elder, then make younger versions of it. Swap in any species you like.</p>
 
@@ -27,11 +27,11 @@
 <div class="pair"><figure class="fig"><img src="assets/guide/w_newwin.jpg" alt="The New tree window"></figure><div>
 <ol class="steps2">
 <li>Press <b>New</b> in the toolbar.</li>
-<li>Type a <b>Species name</b>, for example <i>Douglas Fir</i> or <i>Cedar</i>. Foliage Lab guesses the <b>Tree type</b> from the name; change it if it's wrong.</li>
+<li>Type a <b>Species name</b>, for example <i>Douglas Fir</i> or <i>Cedar</i>. Nature Lab guesses the <b>Tree type</b> from the name; change it if it's wrong.</li>
 <li>Pick what it <b>Starts from</b>: one of Epic's starter trees (Conifer, Deciduous tree, Shrub), a <b>shape</b> preset grown on the matching starter, or an <b>Empty graph</b> to build in the PVE editor.</li>
 <li>Press <b>Create tree</b>.</li>
 </ol>
-<p>Your tree opens straight away. It's the first version of your new species, saved in <code>FoliageLab/&lt;Type&gt;/&lt;Species&gt;/Data</code>. Everything you save from now on is another variation of it.</p></div></div>
+<p>Your tree opens straight away. It's the first version of your new species, saved in <code>NatureLab/&lt;Type&gt;/&lt;Species&gt;/Data</code>. Everything you save from now on is another variation of it.</p></div></div>
 
 <h3 id="b-pick"><span class="step">2</span>Pick a part</h3>
 <figure class="fig"><img src="assets/guide/w_select.jpg" alt="Structure with Primary Branches picked, outlined in the viewport"></figure>
@@ -89,7 +89,7 @@
 
 <h3 id="b-save"><span class="step">8</span>Save it</h3>
 <div class="pair"><figure class="fig"><img src="assets/guide/w_library.jpg" alt="The Library panel"></figure><div>
-<p>The <b>Library</b> shows your species <span class="num">1</span>. The age buttons <span class="num">2</span> filter the list; <b>All</b> shows every version, grouped by stage. Your versions <span class="num">3</span> are tiles with their height and the Foliage Lab logo.</p>
+<p>The <b>Library</b> shows your species <span class="num">1</span>. The age buttons <span class="num">2</span> filter the list; <b>All</b> shows every version, grouped by stage. Your versions <span class="num">3</span> are tiles with their height and the Nature Lab logo.</p>
 <ol class="steps2">
 <li>Press <span class="num">4</span> <b>Save</b> (Ctrl+S) to write over your own version, or <b>Save as new</b> to keep it and add another.</li>
 <li>The stage button <span class="num">5</span> shows where it goes, for example <b>Auto: Elder</b>. Auto picks the stage from the height; click it to choose one yourself.</li>
@@ -104,7 +104,7 @@
 <p>Adjust <b>Size when young</b> and <b>Amount when young</b> per layer until each age looks right. Untick <b>Follows tree age</b> to keep a layer at full size.</p>
 <table><tr><th>Stage</th><th>Auto picks it when the tree is</th></tr>
 <tr><td>Seedling</td><td>under 1 m</td></tr><tr><td>Sapling</td><td>1 to 3 m</td></tr><tr><td>Juvenile</td><td>3 to 8 m</td></tr><tr><td>Mature</td><td>8 to 20 m</td></tr><tr><td>Elder</td><td>20 m and over</td></tr></table></div></div>
-<div class="gnext"><a class="btn" href="foliage-lab-guide.html"><i class="ph ph-arrow-left"></i>Start here</a><a class="btn solid" href="guide-megaplant.html">Adjust a Megaplant<i class="ph ph-arrow-right"></i></a></div>
+<div class="gnext"><a class="btn" href="nature-lab-guide.html"><i class="ph ph-arrow-left"></i>Start here</a><a class="btn solid" href="guide-megaplant.html">Adjust a Megaplant<i class="ph ph-arrow-right"></i></a></div>
 </div></div>
 <div id="foot"></div>
 <script src="assets/site.js"></script>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nature Lab | Ironbridge Games</title>
+<meta name="description" content="Nature Lab: shape Unreal Engine Procedural Vegetation trees like an artist. Growth stages, part-by-part editing, game-ready export.">
+<meta property="og:title" content="Nature Lab | Ironbridge Games">
+<meta property="og:description" content="Nature Lab: shape Unreal Engine Procedural Vegetation trees like an artist. Growth stages, part-by-part editing, game-ready export.">
+<meta property="og:image" content="assets/nature-lab.jpg">
+<link rel="icon" href="assets/bridge.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/duotone/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/icons.css">
+</head>
+<body>
+<div id="nav"></div>
+<section class="phero img" style="background-image:url(assets/nature-lab.jpg)"><div class="wrap">
+<div class="crumb"><a href="index.html">Home</a> / <a href="index.html#tools">Tools</a> / Nature Lab</div>
+<span class="pill2">Coming soon to Fab</span>
+<div style="display:flex;align-items:center;gap:14px;margin-bottom:6px"><img src="assets/nature-lab-logo.png" alt="" style="width:64px;height:64px"><h1 style="margin:0">Nature Lab</h1></div>
+<p>Shape Unreal Engine's Procedural Vegetation trees like an artist, not a programmer. Pick a tree, click a part, drag a slider, save a new growth stage. No graph wrangling.</p>
+<div class="acts"><span class="btn solid off" aria-disabled="true"><i class="ph-duotone ph-shopping-bag-open"></i>Coming soon to Fab</span><a class="btn" href="nature-lab-guide.html"><i class="ph-duotone ph-book-open-text"></i>Read the guide</a></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Everything a vegetation artist needs, nothing they don't</h2>
+<p style="color:var(--dim);max-width:680px;margin:0 0 28px">Built by an environment and vegetation artist with fifteen years in games, for artists who want great trees without living inside a node graph.</p>
+<div class="grid3" id="flf"></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>How it works</h2>
+<div class="grid2" style="align-items:center">
+<ol class="steps2" style="margin:0">
+<li><b>Pick a tree.</b> Choose a type, a species and a growth stage. Megaplants from Fab and your own PVE graphs all show up by themselves.</li>
+<li><b>Shape it.</b> Click the trunk, a branch level, twigs or a foliage layer and change it with readable sliders. The tree regrows as you edit.</li>
+<li><b>Save a stage.</b> Save keeps your edit as a new version under Seedling, Sapling, Juvenile, Mature or Elder. The original never changes.</li>
+<li><b>Export.</b> Make game-ready static or skeletal meshes through Unreal's own vegetation exporter, then see real Dynamic Wind in your level.</li>
+</ol>
+<img class="big" src="assets/fl_library.jpg" alt="The Nature Lab Library: type, species, stage tabs and saved versions">
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>A closer look</h2>
+<div class="shots"><img src="assets/fl_structure.jpg" alt="Structure panel"><img src="assets/fl_info.jpg" alt="Info panel"><img src="assets/fl_figure.jpg" alt="Scene, scale figure settings"></div>
+</div></section>
+
+<section class="band alt"><div class="wrap grid2">
+<div><h2>Specifications</h2>
+<table class="spec">
+<tr><td>Engine</td><td>Unreal Engine 5.8</td></tr>
+<tr><td>Needs</td><td>Procedural Vegetation Editor and PCG plugins (both ship with Unreal, enabled for you)</td></tr>
+<tr><td>Type</td><td>Editor plugin. Adds nothing to your game build.</td></tr>
+<tr><td>Works with</td><td>Quixel Megaplants from Fab and any Procedural Vegetation graph</td></tr>
+<tr><td>Export</td><td>Static (Nanite) and skeletal meshes, with wind settings</td></tr>
+<tr><td>Support</td><td><a href="mailto:ironbridge.support@gmail.com">ironbridge.support@gmail.com</a></td></tr>
+<tr><td>Community</td><td><a href="https://discord.gg/D6E86yjExd">Ironbridge Games Discord</a> (Nature Lab: #support, #showcase, #themes)</td></tr>
+<tr><td>Licence</td><td><a href="licence.html">Fab licence, plus our plain-English summary</a></td></tr>
+</table></div>
+<div><h2>Bought it?</h2><p>The guide takes you from install to your first exported tree: setup, every panel, saving stages, export and wind.</p><a class="btn solid" href="nature-lab-guide.html"><i class="ph-duotone ph-book-open-text"></i>Open the guide</a></div>
+</div></section>
+<div id="foot"></div>
+<script src="assets/site.js"></script>
+<script>{const I=n=>`<span class="eng ic-${n}"></span>`;
+const F=[[I('mature'),'Finds every tree','Scans your project for every Procedural Vegetation graph by itself: Megaplants from Fab, your own graphs, anything.'],
+[I('primary'),'Edit part by part','Trunk, primary and secondary branches, twigs and foliage, each with readable controls: length, thickness, angle, density, start and stop.'],
+[`<div class="stages">${['seedling','sapling','juvenile','mature','elder'].map(I).join('')}</div>`,'Growth stages','Seedling to Elder. Save as many versions of a species as you like, sorted by height, each with its own black and white icon.'],
+[I('trunk'),'Originals stay safe','Library trees are never changed. Every edit saves as a new version.'],
+[I('sapling'),'A proper preview','Scale figure, height indicator, bones view, wind sway, your own lighting and an outline of the selected part.'],
+[I('foliage'),'Game-ready export','Exports through Unreal\u2019s own vegetation exporter, and shows the skeletal version in your level with real Dynamic Wind.']];
+document.getElementById('flf').innerHTML=F.map(([i,h,p])=>`<div class="feat2">${i}<h3>${h}</h3><p>${p}</p></div>`).join('')}</script>
+</body>
+</html>
